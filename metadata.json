@@ -1,0 +1,7 @@
+{
+  "name": "SZ Villaggi Animazione",
+  "description": "Professional landing page for SZ Villaggi Animazione - Entertainment Strategic Partner and Training Academy.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
